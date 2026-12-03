@@ -1,0 +1,508 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.parent{
+	display: flex;
+	justify-content: space-between;
+	background-color: mintcream;
+	border-radius: 20px solid;
+}
+
+.one{
+	font-size: 23px;
+	padding: 0px 5px 0px 0px;
+}
+
+.parent1{
+	font-size: 23px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.two{
+	padding: 0px 30px 0px 2px;
+}
+
+.three{
+	padding: 0px 30px 0px 2px;
+}
+
+.four{
+	padding: 0px 30px 0px 2px;
+}
+
+.five{
+	padding: 0px 30px 0px 2px;
+}
+
+.six{
+	padding: 0px 30px 0px 2px;
+}
+
+.parent2{
+	display: flex;
+	font-size: 20px;
+}
+
+.seven{
+	padding: 27px 12px 0px 0px;
+}
+
+.nine{
+	padding: 27px 3px 0px 15px;
+
+}
+
+.parent3{
+	font-size: 20px;
+	position: absolute;
+	bottom: 480px;
+	right: 600px;
+}
+
+.ten{
+	text-align: center;
+}
+
+.ten {
+	padding: 20px 0px 0px 600px;
+}
+
+.eleven{
+	text-align: center;
+    padding: 0px 0px 0px 600px;
+}
+
+.thirteen{
+	padding: 0px 0px 0px 0px;
+	text-align: center;
+    position: relative;
+}
+
+.parent4{
+	font-size: 20px;
+	text-align: center;
+	padding: 0px 670px 0px 700px;
+	position: absolute;
+	bottom: 70px;
+	right: 45px;
+}
+
+.sixteen{
+	color: white;
+	text-align: center;
+	padding: 0px 0px 0px 0px;
+	background-color: black;
+	width: 110px;
+	height: 20px;
+}
+
+.sixteen h5{
+	text-align: center;
+}
+
+.eighteen{
+	padding: 130px 1000px 0px 200px;
+}
+
+.ninteen{
+	font-size: 20px;
+	padding: 0px 800px 0px 200px;
+}
+
+.parent5{
+	display: flex;
+}
+
+.twenty{
+	padding: 0px 30px 0px 200px;
+	position: relative;
+}
+
+.twenty h4{
+	text-align: center;
+	font-size: 27px;
+}
+
+.twentytwo{
+	padding: 0px 200px 0px 30px;
+}
+
+.twentytwo h4{
+	text-align: center;
+	font-size: 27px;
+}
+
+.twentythree{
+	font-size: 20px;
+	display: flex;
+	position: absolute;
+	top: 1430px;
+	right: 1100px;
+}
+
+.twentyfour{
+	text-decoration: line-through;
+	padding: 0px 5px 0px 0px;
+}
+
+.twentysix{
+    font-size: 20px;
+    display: flex;
+}
+
+.twentyone{
+	position: relative;
+}
+
+.twentyone h4{
+	text-align: center;
+	font-size: 27px;
+}
+
+.twentysix{
+	position: absolute;
+	top: 1430px;
+	right: 680px;
+	font-size: 20px;
+	display: flex;
+}
+
+.twentyseven{
+	text-decoration: line-through;
+	padding: 0px 5px 0px 0px;
+}
+
+.twentytwo{
+	position: relative;
+}
+
+.twentynine{
+	position: absolute;
+	top: 1430px;
+	right: 280px;
+	font-size: 20px;
+	display: flex;
+}
+
+.thirty{
+	text-decoration: line-through;
+	padding: 0px 5px 0px 0px;
+
+}
+
+.thirtytwo{
+	display: flex;
+	font-size: 10px;
+	padding: 60px 0px 0px 740px;
+}
+
+.thirtythree{
+	padding: 0px 15px 0px 0px;
+}
+
+.thirtyfive{
+	padding: 0px 0px 100px 15px;
+}
+
+.thirtysix{
+	padding: 100px 0px 0px 0px;
+	background-image: url(website1pic5.png);
+     width: 1500px;
+     height: 500px;
+     position: relative;
+}
+
+.thirtyseven{
+	position: absolute;
+	top:1950px;
+	right: 330px;
+	padding: 30px 50px 0px 0px;
+	text-align: center;
+	 background-color: white;
+	 width: 800px;
+	 height: 200px;
+}
+
+.thirtyseven h3{
+      font-size: 27px;
+}
+
+.thirtyeight{
+	padding: 50px 0px 0px 390px;
+	font-size: 25px;
+}
+
+.thirtynine{
+	display: flex;
+	padding: 0px 0px 0px 420px;
+}
+
+.fourty{
+	padding: 0px 10px 100px 0px;
+}
+
+.parent6{
+    background-color: dimgrey;
+}
+
+.fourtyone{
+	display: flex;
+	font-size: 20px;
+}
+
+.fourtytwo{
+	padding: 20px 700px 0px 100px;
+}
+
+.fourtythree{
+	display: flex;
+}
+
+.fourtyfour{
+	padding: 20px 30px 0px 0px;
+}
+
+.fourtyfive{
+	padding: 20px 30px 0px 0px;
+}
+
+.fourtysix{
+	padding: 20px 30px 0px 0px;
+}
+
+.fourtyseven{
+	padding: 20px 30px 0px 0px;
+}
+
+.fourtyeight{
+	padding: 20px 30px 0px 0px;
+}
+
+.fourtynine{
+	padding: 20px 50px 0px 100px;
+	font-size: 27px;
+}
+
+.parent7{
+	display: flex;
+}
+
+.fifty{
+	display: flex;
+	font-size: 27px;
+	padding: 70px 0px 0px 300px;
+	color: white;
+}
+
+.fiftyone{
+	padding:0px 30px 0px 0px;	
+}
+
+.fiftytwo{
+	padding:0px 30px 0px 0px;
+	
+}
+
+.fiftythree{
+	padding:0px 30px 0px 0px;
+	
+}
+
+.fiftyfive{
+	position: relative;
+	font-size: 30px;
+	padding: 10px 900px 0px 100px;
+}
+
+.fiftysix{
+	position: absolute;
+	right: 1170px;
+	top: 3005px;
+	font-size: 20px;
+}
+
+.parent8{
+	display: flex;
+}
+
+.fiftyseven{
+	font-size: 27px;
+	padding: 10px 0px 0px 0px;
+    color: white;
+}
+
+.fiftyeight{
+	padding: 30px 250px 0px 90px;
+	font-size: 27px;
+}
+
+.parent9{
+	display: flex;
+	position: relative;
+}
+
+.sixty{
+	padding: 30px 20px 0px 0px;
+	font-size: 27px;
+}
+
+.fiftynine{
+	display: flex;
+}
+
+.sixtyone{
+	padding: 30px 0px 0px 10px;
+	font-size: 27px;
+}
+
+.line{
+	padding: 20px 0px 0px 100px;
+	position: absolute;
+	right: 100px;
+	top: 3070px;
+}
+
+@media screen and (min-width: 320px) and (max-width: 468px){
+	.parent1{
+		display: block;
+	    justify-content: space-evenly;
+	}
+	 .one{
+	 	padding: 0px 300px 0px 100px;
+	 }
+
+	 .parent1{
+	 	padding: 0px 200px 0px 0px;
+	 }
+
+	 .parent2{
+	 	padding: 0px 0px 0px 100px;
+	 }
+
+	 .thirteen{
+	 	padding: 150px 0px 100px 350px;
+	 }
+
+	 .parent3{
+	 	top: 300px;
+	 	left: -50px;
+	 }
+	  .eleven{
+	  	padding: 0px 0px 0px 60z0px;
+	  	text-align: left;
+	  }
+
+	  .parent4{
+            top: 950px;
+            left: -150px;
+            text-align: center;
+	  }
+
+	  .ninteen{
+	  	padding: 0px 0px 0px 200px;
+	  }
+
+	  .parent5{
+	  	display: block;
+	  }
+
+	  .twenty{
+	  	display: flex;
+	  }
+
+	  .twenty h4{
+	  	padding: 100px 0px 0px 0px;
+	  }
+
+	  .twentyone{
+	  	display: flex;
+	  }
+
+	  .twentyone{
+         padding: 40px 0px 0px 200px;   
+	  }
+
+	  .twentyone h4{
+	  	padding: 100px 0px 0px 0px;
+	  }
+
+	  .twentytwo{
+	  	display: flex;
+	  	padding: 40px 0px 100px 200px;
+	  }
+
+	  .twentytwo h4{
+	  	padding: 100px 0px 0px 0px;
+	  }
+
+	  .twentythree{
+	  	top: 1900px;
+	  	left: 600px;
+	  }
+
+	  .twentysix{
+	  	top: 2400px;
+	  	left: 600px;
+	  }
+
+	  .twentynine{
+	  	top: 2950px;
+	  	left: 600px;
+	  }
+
+	  .thirtytwo{
+	  	display: none;
+	  }
+
+	  .thirtysix{
+	  	padding: 50px 0px 0px 0px;
+	  }
+
+	  .thirtyseven{
+	  	top: 3350px;
+	  	left: 450px;
+	  	font-size: 20px;
+	  }
+
+	.fourtyone{
+		display: block;
+		font-size: 30px;
+	}
+
+	.parent7{
+		display: block;
+	}
+
+	.parent8{
+		display: block;
+	}
+
+	.parent9{
+		display: block;
+	}
+
+	.fifty{
+		padding: 0px 0px 0px 100px;
+	}
+
+	.fiftyseven{
+		padding: 0px 0px 0px 100px;
+	}
+
+	.parent6{
+		height: 1000px;
+		width: 1500px;
+	}
+
+	.fiftynine{
+		padding: 0px 0px 0px 100px;
+	}
+
+	.line{
+		display: none;
+	}
+
+	.fourtythree{
+		padding: 0px 0px 0px 100px;
+	}
+}
